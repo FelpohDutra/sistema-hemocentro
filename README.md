@@ -86,4 +86,9 @@ Hemocentro/
 
 ## Participantes
 
-- Nome do integrante 1
+- Caio Chaves
+- Christian Fernandes
+- Felipe Dutra
+- Pedro Mariotto
+- Ricardo de Souza
+  
